@@ -101,7 +101,7 @@
 
       const p = document.createElement('p');
       p.style.margin = '0';
-      p.textContent = 'Consultation brief prepared (Ref ' + refId + '). Send it directly via your email client or copy the formatted brief to send to info@rampartvigilance.com — or call (830) 282-1747.';
+      p.textContent = 'Consultation brief prepared (Ref ' + refId + '). Send it directly via your email client or copy the formatted brief to send to info@rampartvigilance.com — or call (210) 452-5413.';
       feedback.appendChild(p);
 
       const actions = document.createElement('div');
