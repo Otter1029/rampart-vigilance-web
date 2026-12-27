@@ -11,8 +11,8 @@
   --gold-bright: #DFBE6F;
   --gold-dim: rgba(201, 164, 75, 0.12);
   --text-primary: #F1F5F9;
-  --text-secondary: #94A3B8;
-  --text-muted: #64748B;
+  --text-secondary: #B6C2D1;
+  --text-muted: #A8B5C6;
   --status-ok: #34D399;
   --status-err: #F87171;
   --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -1213,4 +1213,74 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   flex-wrap: wrap;
   gap: 0.6rem;
   margin-top: 0.75rem;
+}
+
+/* Compact mobile hero: keep consultation actions above the fold */
+@media (max-width: 640px) {
+  .header-inner {
+    min-height: 60px;
+  }
+  .hero {
+    padding: 1.25rem 0 2rem;
+  }
+  .hero-grid {
+    gap: 1.75rem;
+  }
+  .hero .eyebrow-pill {
+    padding: 0.3rem 0.65rem;
+    margin-bottom: 0.75rem;
+    line-height: 1.35;
+  }
+  .hero h1 {
+    font-size: clamp(1.85rem, 7.5vw, 2.6rem);
+    line-height: 1.1;
+    margin-bottom: 0.65rem;
+  }
+  .hero-motto {
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+  }
+  .hero-lead {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    margin-bottom: 1rem;
+  }
+  .hero-actions {
+    gap: 0.6rem;
+    margin-bottom: 1.25rem;
+  }
+  .hero-actions .btn {
+    min-height: 44px;
+    padding: 0.6rem 0.85rem;
+    line-height: 1.25;
+  }
+}
+@media (max-width: 380px) {
+  .hero {
+    padding-top: 0.9rem;
+  }
+  .hero .eyebrow-pill {
+    font-size: 0.65rem;
+    letter-spacing: 0.02em;
+    gap: 0.35rem;
+    padding: 0.25rem 0.45rem;
+    margin-bottom: 0.6rem;
+  }
+  .hero h1 {
+    font-size: 1.7rem;
+    line-height: 1.08;
+    margin-bottom: 0.5rem;
+  }
+  .hero-motto {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+  }
+  .hero-lead {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    margin-bottom: 0.85rem;
+  }
+  .hero-actions {
+    gap: 0.5rem;
+  }
 }
