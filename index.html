@@ -568,6 +568,11 @@
 
           <div class="intake-form-card">
             <form id="consultation-form" novalidate>
+              <input type="hidden" name="source_page" value="https://www.rampartvigilance.com/#contact">
+              <div class="hp-field" aria-hidden="true">
+                <label for="inquiry-website-hp">Leave this field empty</label>
+                <input type="text" id="inquiry-website-hp" name="website_hp" tabindex="-1" autocomplete="off">
+              </div>
               <div class="form-grid">
                 <div class="form-field">
                   <label for="inquiry-name">Full Name *</label>
@@ -614,6 +619,10 @@
                 </div>
 
                 <div class="form-field full">
+                  <p class="form-security-note" id="form-security-note"><strong>Security notice:</strong> Never submit Social Security numbers (SSNs), case passwords, or confidential payment information through this web form. Share sensitive details only through a secure channel arranged after your consultation.</p>
+                </div>
+
+                <div class="form-field full">
                   <label class="checkbox-row">
                     <input id="inquiry-ack" type="checkbox" required>
                     <span>I confirm this inquiry is for a lawful purpose and understand that Rampart Vigilance, LLC is a licensed Texas private investigation company (TX DPS PSB #A31194901), not a law enforcement agency.</span>
@@ -622,7 +631,7 @@
 
                 <div class="form-field full">
                   <div class="form-actions">
-                    <button class="btn btn-gold" type="submit">Prepare Confidential Inquiry</button>
+                    <button class="btn btn-gold" type="submit" id="inquiry-submit">Send Confidential Inquiry</button>
                     <a class="btn btn-outline" href="tel:+12104525413">Or Call (210) 452-5413</a>
                   </div>
                 </div>
