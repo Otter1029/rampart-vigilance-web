@@ -1304,3 +1304,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .dps-notice .notice-contact { font-style: normal; color: var(--text-secondary); line-height: 1.7; margin: 0 0 0.85rem; overflow-wrap: anywhere; }
 .dps-notice .notice-statement { font-weight: 600; color: var(--text-primary); }
 .legal-body .compliance-panel { margin: 0.5rem 0 1rem; }
+
+/* Quick wins: FAQ, pricing expectation */
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.faq-item h3 { margin-top: 0; }
+.pricing-expectation {
+  margin-top: 0.75rem;
+  color: var(--gold-bright);
+}
+@media (max-width: 768px) {
+  .faq-grid { grid-template-columns: minmax(0, 1fr); }
+}
