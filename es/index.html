@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <title>Rampart Vigilance, LLC | Investigaciones en Texas (#A31194901)</title>
   <meta name="description" content="Empresa de Texas 100% propiedad de veteranos. Investigaciones privadas con licencia TX DPS PSB #A31194901 y consultoría en seguridad no regulada.">
   <link rel="canonical" href="https://www.rampartvigilance.com/es/">
@@ -32,10 +34,11 @@
     .es-service-list { margin: 0.75rem 0 0; padding-left: 1.2rem; color: var(--text-secondary); }
     .es-service-list li + li { margin-top: 0.5rem; }
     .es-disclosure p { color: var(--text-secondary); }
-    .es-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+    .es-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="../es/" aria-label="Rampart Vigilance, LLC Inicio">
@@ -350,5 +353,6 @@
     });
   })();
   </script>
+<script src="../submit-guard.js" defer></script>
 </body>
 </html>
