@@ -1284,3 +1284,23 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     gap: 0.5rem;
   }
 }
+
+/* Legal pages and intake legal disclosures (P1 legal links, 2026-12-27) */
+.legal-container { max-width: 860px; }
+.legal-hero { padding-bottom: 0; }
+.legal-hero h1 { font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0.4rem 0 0.6rem; }
+.legal-meta { color: var(--text-secondary); margin: 0 0 1rem; }
+.legal-body h2 { font-family: var(--font-display); font-size: 1.25rem; color: var(--gold-bright); margin: 2rem 0 0.6rem; }
+.legal-body p, .legal-body li { color: var(--text-secondary); line-height: 1.7; }
+.legal-body a, .intake-legal a, .footer-legal a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 2px; }
+.legal-identity { background: var(--bg-slate); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1rem 1.25rem; margin: 0 0 1.5rem; }
+.legal-identity p { margin: 0; }
+.legal-links, .footer-legal { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0.75rem 0 0; font-size: 0.92rem; }
+.footer-legal { padding-top: 1.25rem; font-size: 0.86rem; }
+.intake-legal { margin-top: 1.5rem; display: grid; gap: 1rem; }
+.intake-legal .legal-links { margin: 0; }
+.dps-notice, .retainer-disclosure { font-size: 1rem; }
+.dps-notice p, .retainer-disclosure p, .dps-notice .notice-contact { font-size: 1rem; }
+.dps-notice .notice-contact { font-style: normal; color: var(--text-secondary); line-height: 1.7; margin: 0 0 0.85rem; overflow-wrap: anywhere; }
+.dps-notice .notice-statement { font-weight: 600; color: var(--text-primary); }
+.legal-body .compliance-panel { margin: 0.5rem 0 1rem; }
