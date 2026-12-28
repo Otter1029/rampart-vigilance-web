@@ -69,7 +69,7 @@
  * form falls back to a pre-filled mailto:info@rampartvigilance.com brief plus
  * a copy button. For local QA, set window.__RV_INTAKE_ENDPOINT_OVERRIDE__.
  */
-const RV_INTAKE_ENDPOINT = "REPLACE_WITH_ENTITY2_APPS_SCRIPT_URL";
+const RV_INTAKE_ENDPOINT = "https://script.google.com/macros/s/AKfycbw1hH92vN7QoVM9TCeliBPMvjB4tgGzwp0T4_Jc4okUTBdOnSw0YnyqCCwkr2_J-KE9/exec";
 
 (() => {
   const RV_PLACEHOLDER = 'REPLACE_WITH_ENTITY2_APPS_SCRIPT_URL';
